@@ -1,0 +1,771 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Our Bread"
+  description="The story of our 24-hour slow-fermented sourdough bread at Magee Street Bakery — made with wild yeast starter 'Olive', locally sourced flour, and pure craft."
+>
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <section class="bread-hero" aria-label="Our sourdough bread">
+    <div class="bread-hero-bg">
+      <img
+        src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/magee-street-about-circle-1024x1024.png"
+        alt="Beautiful sourdough loaves from Magee Street Bakery"
+        class="bread-hero-img"
+        loading="eager"
+        fetchpriority="high"
+        width="1024"
+        height="1024"
+      />
+      <div class="bread-hero-overlay"></div>
+    </div>
+    <div class="bread-hero-content container">
+      <p class="eyebrow eyebrow--light fade-up">Our Sourdough</p>
+      <h1 class="bread-hero-title fade-up fade-up-delay-1">
+        Three ingredients.<br /><em>Infinite craft.</em>
+      </h1>
+      <p class="bread-hero-sub fade-up fade-up-delay-2">
+        Flour. Salt. Water. And a wild-yeast starter we've named Olive.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── PROCESS INTRO ─────────────────────────────────────── -->
+  <section class="section process-intro" aria-label="Our sourdough process">
+    <div class="container process-intro-inner">
+      <div class="process-text">
+        <p class="eyebrow">The Process</p>
+        <h2 class="section-title">The art of<br /><em>slow fermentation</em></h2>
+        <div class="divider-gold"></div>
+        <p>
+          Our sourdough is a 24-hour slow-fermented bread made from the simplest of ingredients: only <strong>flour, salt and water</strong>. But what sets it apart is the process — and the patience.
+        </p>
+        <p>
+          Baked daily, the process begins a full 24 hours before the loaf lands in your hands. This slow development allows the bread to develop a delicious, complex taste and to deliver that distinctive <em>sour</em> character that makes proper sourdough unlike anything else.
+        </p>
+        <p>
+          We offer the option of <strong>plain or seeded loaves</strong> — both include white and wholemeal flour locally sourced from <strong>Heygates</strong>, giving the bread a richer, deeper texture and meaning minimal carbon footprint.
+        </p>
+      </div>
+      <div class="process-image img-zoom">
+        <img
+          src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/magee-street-about-circle-1024x1024.png"
+          alt="Freshly baked sourdough loaves cooling at Magee Street Bakery"
+          loading="lazy"
+          width="600"
+          height="600"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STATS STRIP ───────────────────────────────────────── -->
+  <div class="stats-strip" aria-label="Key facts about our sourdough">
+    <div class="container stats-inner">
+      <div class="stat-item">
+        <span class="stat-num">24hrs</span>
+        <span class="stat-label">Fermentation Time</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">3</span>
+        <span class="stat-label">Ingredients Only</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">Local</span>
+        <span class="stat-label">Heygates Flour</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">Daily</span>
+        <span class="stat-label">Baked Fresh</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── OLIVE THE STARTER ─────────────────────────────────── -->
+  <section class="section olive-section" aria-label="Olive our sourdough starter">
+    <div class="container">
+      <div class="olive-inner">
+        <div class="olive-text">
+          <p class="eyebrow eyebrow--light">Meet Our Secret Ingredient</p>
+          <h2 class="section-title section-title--light">Say hello<br />to <em>"Olive"</em></h2>
+          <div class="divider-gold"></div>
+          <p class="olive-desc">
+            Every sourdough needs a starter — a living culture of wild yeast and bacteria that leavens the bread and gives it flavour. Ours is called <strong style="color: var(--color-gold-light);">Olive</strong>.
+          </p>
+          <p class="olive-desc">
+            Olive was lovingly named by the daughter of Magee Street Bakery's original creator. This aged wild-yeast culture is the vital ingredient that gives our bread its unique, irreplaceable flavour — no two loaves are ever quite the same.
+          </p>
+          <div class="olive-detail">
+            <div class="olive-detail-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Wild, natural yeast culture</span>
+            </div>
+            <div class="olive-detail-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+              <span>Aged over years for depth of flavour</span>
+            </div>
+            <div class="olive-detail-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Passed through every ownership</span>
+            </div>
+          </div>
+        </div>
+        <div class="olive-visual">
+          <div class="olive-circle">
+            <div class="olive-circle-inner">
+              <span class="olive-name">Olive</span>
+              <span class="olive-subtitle">Our starter,<br/>our soul</span>
+            </div>
+          </div>
+          <div class="olive-ingredients">
+            <div class="ingredient">
+              <div class="ingredient-icon">🌾</div>
+              <span>Flour</span>
+            </div>
+            <div class="ingredient">
+              <div class="ingredient-icon">💧</div>
+              <span>Water</span>
+            </div>
+            <div class="ingredient">
+              <div class="ingredient-icon">🧂</div>
+              <span>Salt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LOAF OPTIONS ──────────────────────────────────────── -->
+  <section class="section loaves-section" aria-label="Our loaf options">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Choose Your Loaf</p>
+        <h2 class="section-title">Plain or seeded — <em>both perfect</em></h2>
+        <div class="divider-gold"></div>
+        <p class="section-sub">Both loaves use a mix of white and wholemeal flour sourced from Heygates, local Northamptonshire millers.</p>
+      </div>
+
+      <div class="loaves-grid">
+        <div class="loaf-card">
+          <div class="loaf-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2z"/><path d="M3 6h18l-1 14H4L3 6z"/><path d="M8 6v4"/><path d="M16 6v4"/><path d="M12 6v4"/></svg>
+          </div>
+          <h3>Classic Plain</h3>
+          <p>Our original sourdough — clean, pure, and deeply flavourful. White and wholemeal flour beautifully balanced, with that distinctive open crumb and chewy crust that proper sourdough demands.</p>
+          <ul class="loaf-qualities">
+            <li>Open, irregular crumb</li>
+            <li>Crisp, caramelised crust</li>
+            <li>Complex, mellow sour notes</li>
+            <li>Perfect for toast or alongside soup</li>
+          </ul>
+        </div>
+
+        <div class="loaf-card loaf-card--featured">
+          <div class="loaf-badge">Popular</div>
+          <div class="loaf-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2z"/><path d="M3 6h18l-1 14H4L3 6z"/><circle cx="8" cy="13" r="1" fill="currentColor"/><circle cx="12" cy="11" r="1" fill="currentColor"/><circle cx="16" cy="13" r="1" fill="currentColor"/><circle cx="10" cy="15" r="1" fill="currentColor"/><circle cx="14" cy="15" r="1" fill="currentColor"/></svg>
+          </div>
+          <h3>Seeded Sourdough</h3>
+          <p>All the character of our classic loaf, but enriched with a generous blend of seeds pressed into the crust and folded through the dough. A richer texture, nuttier finish.</p>
+          <ul class="loaf-qualities">
+            <li>Seed-encrusted golden crust</li>
+            <li>Nutty, rounded flavour</li>
+            <li>Added texture and nutrition</li>
+            <li>Exceptional toasted with good butter</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LOCAL SOURCING ────────────────────────────────────── -->
+  <section class="section sourcing-section" aria-label="Local sourcing">
+    <div class="container sourcing-inner">
+      <div class="sourcing-badge-wrap">
+        <div class="sourcing-badge">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><path d="M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+          <span>Heygates</span>
+          <small>Northamptonshire</small>
+        </div>
+      </div>
+      <div class="sourcing-text">
+        <p class="eyebrow">Local Sourcing</p>
+        <h2 class="section-title">Flour from just<br /><em>down the road</em></h2>
+        <div class="divider-gold"></div>
+        <p>
+          Our flour comes from <strong>Heygates</strong> — Northamptonshire millers with a long history of producing quality stone-ground flours. Sourcing locally means a minimal carbon footprint, a fresher product, and a direct connection to the land our bread comes from.
+        </p>
+        <p>
+          Using a blend of <em>white and wholemeal flours</em> from Heygates gives our bread a richer, deeper texture than most — and a flavour that reflects the region it's made in.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ───────────────────────────────────────────────── -->
+  <section class="bread-cta-section" aria-label="Get our bread">
+    <div class="container bread-cta-inner">
+      <h2>Come taste the difference</h2>
+      <p>Available to buy in-store during opening hours. Pre-orders available by phone.</p>
+      <div class="bread-cta-actions">
+        <a href="/visit" class="btn-primary">Visit Us</a>
+        <a href="tel:01604634407" class="btn-outline">Pre-order by phone</a>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  /* ─── HERO ─────────────────────────────────────────────── */
+  .bread-hero {
+    position: relative;
+    height: 65vh;
+    min-height: 480px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    padding-bottom: 5rem;
+    margin-top: 72px;
+  }
+
+  .bread-hero-bg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .bread-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .bread-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(28, 15, 7, 0.88) 0%, rgba(28, 15, 7, 0.4) 55%, rgba(28, 15, 7, 0.1) 100%);
+  }
+
+  .bread-hero-content {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    max-width: 640px;
+  }
+
+  .bread-hero-title {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.1;
+    margin: 0.75rem 0;
+  }
+
+  .bread-hero-title em {
+    color: var(--color-gold-light);
+    font-style: italic;
+  }
+
+  .bread-hero-sub {
+    font-size: 1.0625rem;
+    color: rgba(255,255,255,0.78);
+    font-weight: 300;
+  }
+
+  /* ─── PROCESS INTRO ─────────────────────────────────────── */
+  .process-intro {
+    background: var(--color-cream);
+  }
+
+  .process-intro-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .process-intro-inner {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .process-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .process-text p {
+    font-size: 1rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .process-text strong {
+    color: var(--color-espresso);
+    font-weight: 600;
+  }
+
+  .process-text em {
+    color: var(--color-brown);
+    font-style: italic;
+  }
+
+  .process-image {
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(28, 15, 7, 0.12);
+  }
+
+  .process-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2rem;
+  }
+
+  /* ─── STATS STRIP ─────────────────────────────────────────── */
+  .stats-strip {
+    background: var(--color-espresso);
+    padding-block: 3rem;
+  }
+
+  .stats-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.375rem;
+  }
+
+  .stat-num {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-gold-light);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: rgba(250, 247, 242, 0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 1px;
+    height: 48px;
+    background: rgba(255,255,255,0.1);
+    display: none;
+  }
+
+  @media (min-width: 640px) {
+    .stat-divider { display: block; }
+  }
+
+  /* ─── OLIVE SECTION ─────────────────────────────────────── */
+  .olive-section {
+    background: var(--color-espresso);
+    color: var(--color-cream);
+  }
+
+  .olive-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .olive-inner {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    margin-bottom: 0.75rem;
+  }
+
+  .eyebrow--light {
+    color: var(--color-gold-light);
+  }
+
+  .section-title {
+    font-size: clamp(1.875rem, 4vw, 2.75rem);
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .section-title em {
+    color: var(--color-brown);
+    font-style: italic;
+  }
+
+  .section-title--light {
+    color: var(--color-white);
+  }
+
+  .section-title--light em {
+    color: var(--color-gold-light);
+  }
+
+  .section-sub {
+    font-size: 1rem;
+    color: var(--color-muted);
+    max-width: 540px;
+    margin: 0.75rem auto 0;
+  }
+
+  .olive-desc {
+    font-size: 1rem;
+    color: rgba(250, 247, 242, 0.72);
+    line-height: 1.7;
+    margin-bottom: 0.75rem;
+  }
+
+  .olive-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .olive-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    color: rgba(250, 247, 242, 0.7);
+  }
+
+  .olive-detail-item svg {
+    color: var(--color-gold);
+    flex-shrink: 0;
+  }
+
+  .olive-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .olive-circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, var(--color-gold), var(--color-brown));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 80px rgba(201, 147, 62, 0.3);
+    animation: breathe 4s ease-in-out infinite;
+  }
+
+  @keyframes breathe {
+    0%, 100% { transform: scale(1); box-shadow: 0 0 80px rgba(201, 147, 62, 0.3); }
+    50% { transform: scale(1.03); box-shadow: 0 0 100px rgba(201, 147, 62, 0.5); }
+  }
+
+  .olive-circle-inner {
+    text-align: center;
+    color: var(--color-espresso);
+  }
+
+  .olive-name {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 2.25rem;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 0.375rem;
+  }
+
+  .olive-subtitle {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.65;
+  }
+
+  .olive-ingredients {
+    display: flex;
+    gap: 2.5rem;
+  }
+
+  .ingredient {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(250, 247, 242, 0.7);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .ingredient-icon {
+    font-size: 1.75rem;
+    line-height: 1;
+  }
+
+  /* ─── LOAVES ─────────────────────────────────────────────── */
+  .loaves-section {
+    background: var(--color-parchment);
+  }
+
+  .section-intro {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .loaves-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  @media (min-width: 640px) {
+    .loaves-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .loaf-card {
+    position: relative;
+    background: var(--color-white);
+    border-radius: 1.75rem;
+    padding: 2.5rem 2rem;
+    border: 1px solid rgba(201, 147, 62, 0.15);
+    transition: transform 250ms ease, box-shadow 250ms ease;
+    text-align: center;
+  }
+
+  .loaf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(28, 15, 7, 0.1);
+  }
+
+  .loaf-card--featured {
+    border-color: var(--color-gold);
+    background: linear-gradient(160deg, rgba(201, 147, 62, 0.05), var(--color-white));
+  }
+
+  .loaf-badge {
+    position: absolute;
+    top: -0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-gold);
+    color: var(--color-espresso);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.25rem 1rem;
+    border-radius: 9999px;
+  }
+
+  .loaf-icon {
+    display: flex;
+    justify-content: center;
+    color: var(--color-brown);
+    margin-bottom: 1.25rem;
+  }
+
+  .loaf-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  .loaf-card p {
+    font-size: 0.9375rem;
+    color: var(--color-muted);
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+  }
+
+  .loaf-qualities {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+  }
+
+  .loaf-qualities li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+  }
+
+  .loaf-qualities li::before {
+    content: '';
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    flex-shrink: 0;
+  }
+
+  /* ─── SOURCING ───────────────────────────────────────────── */
+  .sourcing-section {
+    background: var(--color-cream);
+  }
+
+  .sourcing-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 768px) {
+    .sourcing-inner {
+      grid-template-columns: auto 1fr;
+    }
+  }
+
+  .sourcing-badge-wrap {
+    display: flex;
+    justify-content: center;
+  }
+
+  .sourcing-badge {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: var(--color-parchment);
+    border: 2px solid rgba(201, 147, 62, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    text-align: center;
+    color: var(--color-brown);
+  }
+
+  .sourcing-badge svg {
+    margin-bottom: 0.25rem;
+  }
+
+  .sourcing-badge span {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .sourcing-badge small {
+    font-size: 0.75rem;
+    color: var(--color-warm-gray);
+    font-weight: 500;
+  }
+
+  .sourcing-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .sourcing-text p {
+    font-size: 1rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .sourcing-text strong {
+    color: var(--color-espresso);
+    font-weight: 600;
+  }
+
+  .sourcing-text em {
+    color: var(--color-brown);
+    font-style: italic;
+  }
+
+  /* ─── CTA ────────────────────────────────────────────────── */
+  .bread-cta-section {
+    background: linear-gradient(135deg, var(--color-brown) 0%, var(--color-espresso) 100%);
+    padding-block: 5rem;
+    text-align: center;
+  }
+
+  .bread-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .bread-cta-section h2 {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 600;
+    color: var(--color-white);
+  }
+
+  .bread-cta-section p {
+    color: rgba(250, 247, 242, 0.7);
+    font-size: 1rem;
+  }
+
+  .bread-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .bread-cta-section .btn-primary {
+    background: var(--color-gold);
+    color: var(--color-espresso);
+  }
+
+  .bread-cta-section .btn-primary:hover {
+    background: var(--color-gold-light);
+  }
+
+  .bread-cta-section .btn-outline {
+    color: rgba(250, 247, 242, 0.85);
+    border-color: rgba(250, 247, 242, 0.35);
+  }
+
+  .bread-cta-section .btn-outline:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border-color: rgba(255,255,255,0.6);
+  }
+</style>

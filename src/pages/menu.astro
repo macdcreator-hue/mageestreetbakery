@@ -1,0 +1,860 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Menu"
+  description="Explore the Magee Street Bakery menu — freshly baked pastries, specialist sandwiches, vegan & vegetarian options, Scotch Egg Sundays, and specialty drinks."
+>
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <section class="menu-hero" aria-label="Menu hero">
+    <div class="menu-hero-bg">
+      <img
+        src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/DSF0124-1024x1024.jpg"
+        alt="Fresh pastries and baked goods at Magee Street Bakery"
+        class="menu-hero-img"
+        loading="eager"
+        fetchpriority="high"
+        width="1024"
+        height="1024"
+      />
+      <div class="menu-hero-overlay"></div>
+    </div>
+    <div class="menu-hero-content container">
+      <p class="eyebrow eyebrow--light fade-up">From Our Kitchen</p>
+      <h1 class="menu-hero-title fade-up fade-up-delay-1">
+        Something<br /><em>for everyone</em>
+      </h1>
+      <p class="menu-hero-sub fade-up fade-up-delay-2">
+        Our menu changes regularly. Check our socials for weekly specials.
+      </p>
+      <div class="menu-nav fade-up fade-up-delay-3">
+        <a href="#pastries" class="menu-nav-link">Pastries</a>
+        <a href="#sandwiches" class="menu-nav-link">Sandwiches</a>
+        <a href="#vegan" class="menu-nav-link">Vegan &amp; Veggie</a>
+        <a href="#scotch-egg" class="menu-nav-link">Scotch Egg</a>
+        <a href="#drinks" class="menu-nav-link">Drinks</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NOTICE BANNER ─────────────────────────────────────── -->
+  <div class="menu-notice">
+    <div class="container menu-notice-inner">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <p>Our menu changes regularly with seasonal offerings. Follow us on <a href="https://www.instagram.com/mageestreetbakery/" target="_blank" rel="noopener noreferrer">Instagram</a> for weekly specials, or call us on <a href="tel:01604634407">01604 634407</a>.</p>
+    </div>
+  </div>
+
+  <!-- ─── PASTRIES ──────────────────────────────────────────── -->
+  <section id="pastries" class="section menu-section" aria-label="Pastries">
+    <div class="container">
+      <div class="menu-section-header">
+        <div class="menu-section-image img-zoom">
+          <img
+            src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/DSF0124-1024x1024.jpg"
+            alt="Fresh pastries at Magee Street Bakery"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="menu-section-text">
+          <span class="category-tag">Daily Bake</span>
+          <h2 class="section-title">Pastries</h2>
+          <div class="divider-gold"></div>
+          <p>
+            Baked fresh every morning — buttery, flaky, and worth getting up for. From classic croissants to seasonal filled pastries, our rotation keeps things interesting.
+          </p>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <h4>Croissant</h4>
+                <p>Classic all-butter, baked until deep golden and shattering crisp</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Pain au Chocolat</h4>
+                <p>Buttery layers around a generous dark chocolate filling</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Cinnamon Swirl</h4>
+                <p>Soft, enriched dough with warming cinnamon and a light glaze</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Seasonal Pastry Special</h4>
+                <p>Changes weekly — follow our socials to see what's in the oven</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SANDWICHES ────────────────────────────────────────── -->
+  <section id="sandwiches" class="section menu-section menu-section--alt" aria-label="Sandwich specials">
+    <div class="container">
+      <div class="menu-section-header menu-section-header--reverse">
+        <div class="menu-section-image img-zoom">
+          <img
+            src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/DSF0444-1024x1024.jpg"
+            alt="Specialist sandwiches at Magee Street Bakery"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="menu-section-text">
+          <span class="category-tag">Lunchtime</span>
+          <h2 class="section-title">Sandwich Specials</h2>
+          <div class="divider-gold"></div>
+          <p>
+            Generously filled hot and cold sandwiches made to order — served on our own sourdough or choice of bread. The toasties are legendary.
+          </p>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <h4>Breakfast Toastie</h4>
+                <p>A hearty start — fillings rotate but always satisfying</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Hot Sandwich Special</h4>
+                <p>The weekly special — always worth asking what's on</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Cold Sandwich</h4>
+                <p>Fresh, seasonal ingredients on house bread</p>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Weekly Special</h4>
+                <p>Changes weekly — check our Instagram for the full lineup</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── VEGAN ─────────────────────────────────────────────── -->
+  <section id="vegan" class="section menu-section" aria-label="Vegan and vegetarian">
+    <div class="container">
+      <div class="menu-section-header">
+        <div class="menu-section-image img-zoom">
+          <img
+            src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/vegan-veggie-1024x1024.png"
+            alt="Vegan and vegetarian options at Magee Street Bakery"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="menu-section-text">
+          <span class="category-tag category-tag--green">Plant-Based</span>
+          <h2 class="section-title">Vegan &amp; Vegetarian</h2>
+          <div class="divider-gold"></div>
+          <p>
+            Great plant-based food isn't an afterthought at Magee Street — it's made with the same creativity and quality as everything else on the menu. No compromise.
+          </p>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <h4>Vegan Sandwich Special</h4>
+                <p>Seasonal plant-based fillings with bold flavours</p>
+              </div>
+              <span class="diet-tag">VE</span>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Vegetarian Toastie</h4>
+                <p>Melted, gooey goodness — no meat required</p>
+              </div>
+              <span class="diet-tag diet-tag--v">V</span>
+            </div>
+            <div class="menu-item">
+              <div>
+                <h4>Vegan Pastry</h4>
+                <p>Seasonal plant-based bakes — available when in rotation</p>
+              </div>
+              <span class="diet-tag">VE</span>
+            </div>
+          </div>
+          <p class="menu-milk-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Milk alternatives available: Oatly oat milk, soya milk, and coconut milk. Just ask.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SCOTCH EGG ────────────────────────────────────────── -->
+  <section id="scotch-egg" class="section scotch-egg-section" aria-label="Scotch Egg Sundays">
+    <div class="container">
+      <div class="scotch-egg-inner">
+        <div class="scotch-egg-image img-zoom">
+          <img
+            src="https://mageestreetbakery.co.uk/wp-content/uploads/2020/12/DSF0129-1024x1024.jpg"
+            alt="The famous Magee Street Bakery Scotch Egg Sunday special"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="scotch-egg-text">
+          <span class="category-tag category-tag--gold">Sunday Only</span>
+          <h2 class="section-title section-title--light">Scotch Egg<br /><em>Sundays</em></h2>
+          <div class="divider-gold"></div>
+          <p class="scotch-egg-desc">
+            The legend. The Sunday special that Magee Street is arguably most famous for among its loyal regulars. A proper, handmade Scotch Egg — crispy, golden, and deeply satisfying.
+          </p>
+          <p class="scotch-egg-desc">
+            Available <strong>Sundays only</strong>, while stocks last. Come early — they go fast.
+          </p>
+          <div class="scotch-egg-info">
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Sunday 9am–1pm</span>
+            </div>
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/></svg>
+              <span>Magee Street, Northampton</span>
+            </div>
+          </div>
+          <a href="/visit" class="btn-outline btn-outline--light">Plan Your Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DRINKS ────────────────────────────────────────────── -->
+  <section id="drinks" class="section drinks-section" aria-label="Drinks menu">
+    <div class="container">
+      <div class="section-intro">
+        <p class="eyebrow">Drinks</p>
+        <h2 class="section-title">Exceptional drinks,<br /><em>carefully chosen</em></h2>
+        <div class="divider-gold"></div>
+        <p class="section-sub">
+          Every drink on our menu is chosen because it's genuinely the best option we could find — from the coffee roastery down the road to the tea blenders who take it as seriously as we do.
+        </p>
+      </div>
+
+      <div class="drinks-grid">
+        <!-- Coffee -->
+        <div class="drink-card">
+          <div class="drink-logo">
+            <img
+              src="https://mageestreetbakery.co.uk/wp-content/uploads/elementor/thumbs/carrara-coffee-logo-ozytjjemzcmgo8x91ei89cytrewjx0vwa3rzhlhtfs.png"
+              alt="Carrara Coffee"
+              loading="lazy"
+              width="120"
+              height="50"
+            />
+          </div>
+          <h3>Coffee by Carrara</h3>
+          <p class="drink-source">Locally roasted in Northampton</p>
+          <div class="drink-items">
+            <span>Espresso</span>
+            <span>Flat White</span>
+            <span>Cappuccino</span>
+            <span>Latte</span>
+            <span>Americano</span>
+            <span>Filter Coffee</span>
+          </div>
+          <p class="drink-note">Milk alternatives: Oatly, soya, coconut — just ask.</p>
+        </div>
+
+        <!-- Tea -->
+        <div class="drink-card">
+          <div class="drink-logo">
+            <img
+              src="https://mageestreetbakery.co.uk/wp-content/uploads/elementor/thumbs/brew-tea-ozytjqxci0wr94mbthr8tb2iihvhmlpqz4zvbt6n3k.png"
+              alt="Brew Tea Co"
+              loading="lazy"
+              width="120"
+              height="50"
+            />
+          </div>
+          <h3>Tea by Brew Tea Co.</h3>
+          <p class="drink-source">Premium loose-leaf tea</p>
+          <div class="drink-items">
+            <span>English Breakfast</span>
+            <span>Earl Grey</span>
+            <span>Green Tea</span>
+            <span>Peppermint</span>
+            <span>Chamomile</span>
+            <span>And more…</span>
+          </div>
+          <p class="drink-note">A full range of loose-leaf blends always available.</p>
+        </div>
+
+        <!-- Soft Drinks -->
+        <div class="drink-card">
+          <div class="drink-logo">
+            <img
+              src="https://mageestreetbakery.co.uk/wp-content/uploads/elementor/thumbs/karma-red-ozytjst09rlebn4vh3h55t39diqid2ay08r6854ric.png"
+              alt="Karma Drinks"
+              loading="lazy"
+              width="120"
+              height="50"
+            />
+          </div>
+          <h3>Soft Drinks by Karma</h3>
+          <p class="drink-source">Ethical, fair-trade soft drinks</p>
+          <div class="drink-items">
+            <span>Cola</span>
+            <span>Lemonade</span>
+            <span>Ginger Beer</span>
+            <span>Orange</span>
+            <span>Apple</span>
+            <span>Seasonal flavours</span>
+          </div>
+          <p class="drink-note">Healthy, fair-trade alternatives that actually taste great.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ───────────────────────────────────────────────── -->
+  <section class="menu-cta-section" aria-label="Visit us">
+    <div class="container menu-cta-inner">
+      <h2>Ready to eat?</h2>
+      <p>Visit us Wednesday to Sunday — or pre-order by phone.</p>
+      <div class="menu-cta-actions">
+        <a href="/visit" class="btn-primary">Find Us</a>
+        <a href="tel:01604634407" class="btn-outline">Call to Pre-order</a>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  /* ─── HERO ─────────────────────────────────────────────── */
+  .menu-hero {
+    position: relative;
+    height: 60vh;
+    min-height: 440px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    padding-bottom: 3rem;
+    margin-top: 72px;
+  }
+
+  .menu-hero-bg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .menu-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+
+  .menu-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(28, 15, 7, 0.9) 0%, rgba(28, 15, 7, 0.4) 55%, rgba(28, 15, 7, 0.1) 100%);
+  }
+
+  .menu-hero-content {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+  }
+
+  .eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    margin-bottom: 0.75rem;
+  }
+
+  .eyebrow--light { color: var(--color-gold-light); }
+
+  .menu-hero-title {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+  }
+
+  .menu-hero-title em {
+    color: var(--color-gold-light);
+    font-style: italic;
+  }
+
+  .menu-hero-sub {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.7);
+    font-weight: 300;
+    margin-bottom: 1.75rem;
+  }
+
+  .menu-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .menu-nav-link {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.75);
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+    padding: 0.375rem 0.875rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.15);
+    transition: background-color 200ms ease, color 200ms ease;
+    cursor: pointer;
+  }
+
+  .menu-nav-link:hover {
+    background: rgba(201, 147, 62, 0.3);
+    color: #fff;
+    border-color: var(--color-gold);
+  }
+
+  /* ─── NOTICE ─────────────────────────────────────────────── */
+  .menu-notice {
+    background: rgba(201, 147, 62, 0.1);
+    border-bottom: 1px solid rgba(201, 147, 62, 0.2);
+    padding-block: 0.875rem;
+  }
+
+  .menu-notice-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    color: var(--color-brown);
+  }
+
+  .menu-notice svg {
+    flex-shrink: 0;
+  }
+
+  .menu-notice a {
+    color: var(--color-brown);
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* ─── MENU SECTIONS ─────────────────────────────────────── */
+  .menu-section {
+    background: var(--color-cream);
+  }
+
+  .menu-section--alt {
+    background: var(--color-parchment);
+  }
+
+  .menu-section-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .menu-section-header {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .menu-section-header--reverse .menu-section-image {
+      order: 2;
+    }
+
+    .menu-section-header--reverse .menu-section-text {
+      order: 1;
+    }
+  }
+
+  .menu-section-image {
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(28, 15, 7, 0.12);
+    aspect-ratio: 1;
+  }
+
+  .menu-section-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 2rem;
+  }
+
+  .menu-section-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+
+  .menu-section-text > p {
+    font-size: 1rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .section-title {
+    font-size: clamp(1.875rem, 4vw, 2.5rem);
+    font-weight: 600;
+    margin-bottom: 0;
+  }
+
+  .section-title em {
+    color: var(--color-brown);
+    font-style: italic;
+  }
+
+  .section-title--light {
+    color: var(--color-white);
+  }
+
+  .section-title--light em {
+    color: var(--color-gold-light);
+  }
+
+  .category-tag {
+    display: inline-block;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-brown);
+    background: rgba(201, 147, 62, 0.12);
+    padding: 0.3rem 0.75rem;
+    border-radius: 9999px;
+    width: fit-content;
+  }
+
+  .category-tag--green {
+    color: #2D6A4F;
+    background: rgba(45, 106, 79, 0.1);
+  }
+
+  .category-tag--gold {
+    color: var(--color-espresso);
+    background: var(--color-gold);
+  }
+
+  .menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(201, 147, 62, 0.12);
+  }
+
+  .menu-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .menu-item h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    color: var(--color-espresso);
+  }
+
+  .menu-item p {
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    line-height: 1.5;
+  }
+
+  .diet-tag {
+    flex-shrink: 0;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    background: rgba(45, 106, 79, 0.12);
+    color: #2D6A4F;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    margin-top: 2px;
+  }
+
+  .diet-tag--v {
+    background: rgba(120, 53, 15, 0.1);
+    color: var(--color-brown);
+  }
+
+  .menu-milk-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.8125rem !important;
+    color: var(--color-warm-gray) !important;
+    background: rgba(201, 147, 62, 0.06);
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border: 1px solid rgba(201, 147, 62, 0.15);
+    margin-top: 0.25rem;
+  }
+
+  .menu-milk-note svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: var(--color-gold);
+  }
+
+  /* ─── SCOTCH EGG ─────────────────────────────────────────── */
+  .scotch-egg-section {
+    background: var(--color-espresso);
+    color: var(--color-cream);
+  }
+
+  .scotch-egg-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .scotch-egg-inner {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .scotch-egg-image {
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    aspect-ratio: 1;
+  }
+
+  .scotch-egg-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 2rem;
+  }
+
+  .scotch-egg-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .scotch-egg-desc {
+    font-size: 1rem;
+    color: rgba(250, 247, 242, 0.72);
+    line-height: 1.7;
+  }
+
+  .scotch-egg-desc strong {
+    color: var(--color-gold-light);
+    font-weight: 600;
+  }
+
+  .scotch-egg-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+  }
+
+  .info-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+    color: rgba(250, 247, 242, 0.65);
+  }
+
+  .info-item svg {
+    color: var(--color-gold);
+  }
+
+  .btn-outline--light {
+    color: rgba(255,255,255,0.9);
+    border-color: rgba(255,255,255,0.4);
+  }
+
+  .btn-outline--light:hover {
+    background-color: rgba(255,255,255,0.15);
+    color: #fff;
+    border-color: rgba(255,255,255,0.7);
+  }
+
+  /* ─── DRINKS ─────────────────────────────────────────────── */
+  .drinks-section {
+    background: var(--color-parchment);
+  }
+
+  .section-intro {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .section-sub {
+    font-size: 1rem;
+    color: var(--color-muted);
+    max-width: 520px;
+    margin: 0.75rem auto 0;
+  }
+
+  .drinks-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .drinks-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .drink-card {
+    background: var(--color-white);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    border: 1px solid rgba(201, 147, 62, 0.12);
+    text-align: center;
+    transition: transform 250ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 250ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .drink-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 50px rgba(28, 15, 7, 0.1);
+    }
+  }
+
+  .drink-logo {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .drink-logo img {
+    max-height: 44px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .drink-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+
+  .drink-source {
+    font-size: 0.8125rem;
+    color: var(--color-gold);
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  .drink-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .drink-items span {
+    font-size: 0.8125rem;
+    background: rgba(201, 147, 62, 0.08);
+    color: var(--color-muted);
+    padding: 0.2rem 0.625rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(201, 147, 62, 0.15);
+  }
+
+  .drink-note {
+    font-size: 0.8125rem;
+    color: var(--color-warm-gray);
+    line-height: 1.5;
+  }
+
+  /* ─── CTA ────────────────────────────────────────────────── */
+  .menu-cta-section {
+    background: linear-gradient(135deg, var(--color-brown) 0%, var(--color-espresso) 100%);
+    padding-block: 5rem;
+    text-align: center;
+  }
+
+  .menu-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .menu-cta-section h2 {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 600;
+    color: var(--color-white);
+  }
+
+  .menu-cta-section p {
+    color: rgba(250, 247, 242, 0.7);
+  }
+
+  .menu-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .menu-cta-section .btn-primary {
+    background: var(--color-gold);
+    color: var(--color-espresso);
+  }
+
+  .menu-cta-section .btn-primary:hover {
+    background: var(--color-gold-light);
+  }
+
+  .menu-cta-section .btn-outline {
+    color: rgba(250, 247, 242, 0.85);
+    border-color: rgba(250, 247, 242, 0.35);
+  }
+
+  .menu-cta-section .btn-outline:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border-color: rgba(255,255,255,0.6);
+  }
+</style>
